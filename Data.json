@@ -1,0 +1,84 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "iPhone 9",
+      "description": "An Apple mobile which is nothing like Apple",
+      "price": 549,
+      "thumbnail": "https://cdn.dummyjson.com/product-images/1/thumbnail.jpg",
+      "quantity": 1
+    },
+    {
+      "id": 2,
+      "title": "Samsung Galaxy S21",
+      "description": "Flagship smartphone with pro-grade camera and fast performance",
+      "price": 799,
+      "thumbnail": "https://cdn.dummyjson.com/product-images/2/thumbnail.jpg",
+      "quantity": 1
+    },
+    {
+      "id": 3,
+      "title": "OnePlus Nord CE",
+      "description": "Smooth performance and stunning screen for everyday use",
+      "price": 349,
+      "thumbnail": "https://cdn.dummyjson.com/product-images/3/thumbnail.jpg",
+      "quantity": 1
+    },
+    {
+      "id": 4,
+      "title": "MacBook Air M1",
+      "description": "Apple M1 chip with 8-core CPU and 7-core GPU",
+      "price": 999,
+      "thumbnail": "https://cdn.dummyjson.com/product-images/4/thumbnail.jpg",
+      "quantity": 1
+    },
+    {
+      "id": 5,
+      "title": "Dell XPS 13",
+      "description": "Ultra-premium laptop with InfinityEdge display",
+      "price": 1199,
+      "thumbnail": "https://cdn.dummyjson.com/product-images/5/thumbnail.jpg",
+      "quantity": 1
+    },
+    {
+      "id": 6,
+      "title": "Sony WH-1000XM4",
+      "description": "Industry-leading noise-canceling wireless headphones",
+      "price": 299,
+      "thumbnail": "https://cdn.dummyjson.com/product-images/6/thumbnail.jpg",
+      "quantity": 1
+    },
+    {
+      "id": 7,
+      "title": "Apple Watch Series 7",
+      "description": "The largest, most durable Apple Watch display ever",
+      "price": 399,
+      "thumbnail": "https://cdn.dummyjson.com/product-images/7/thumbnail.jpg",
+      "quantity": 1
+    },
+    {
+      "id": 8,
+      "title": "Logitech MX Master 3",
+      "description": "Advanced ergonomic wireless mouse for productivity",
+      "price": 99,
+      "thumbnail": "https://cdn.dummyjson.com/product-images/8/thumbnail.jpg",
+      "quantity": 1
+    },
+    {
+      "id": 9,
+      "title": "Canon EOS M50",
+      "description": "Compact mirrorless camera with 4K video",
+      "price": 679,
+      "thumbnail": "https://cdn.dummyjson.com/product-images/9/thumbnail.jpg",
+      "quantity": 1
+    },
+    {
+      "id": 10,
+      "title": "Nike Air Max 270",
+      "description": "Comfortable lifestyle sneakers with iconic Air cushioning",
+      "price": 150,
+      "thumbnail": "https://cdn.dummyjson.com/product-images/10/thumbnail.jpg",
+      "quantity": 1
+    }
+  ]
+}
